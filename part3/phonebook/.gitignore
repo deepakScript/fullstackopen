@@ -1,0 +1,12 @@
+# Node backend
+node_modules/
+dist/
+build/
+.env
+.env.local
+logs/
+coverage/
+npm-debug.log*
+pnpm-debug.log*
+.vscode/
+.idea/
