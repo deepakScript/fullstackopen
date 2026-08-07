@@ -1,0 +1,36 @@
+{
+  "name": "BlogList",
+  "version": "1.0.0",
+  "description": "BlogList is a simple web application that allows users to create, read, update, and delete blog posts. It provides a user-friendly interface for managing blog content and supports features such as user authentication, commenting, and categorization of posts.",
+  "main": "index.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node index.js",
+    "dev": "cross-env NODE_ENV=development nodemon index.js",
+    "lint": "eslint .",
+    "test": "cross-env NODE_ENV=test jest --verbose --runInBand",
+    "start:test": "cross-env NODE_ENV=test node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.25.0",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.3.0",
+    "cors": "^2.8.6",
+    "cors-env": "^1.0.2",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-async-errors": "^3.1.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.1",
+    "mongoose-unique-validator": "^6.1.1",
+    "morgan": "^1.11.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.8.0",
+    "jest": "^30.4.2",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.2.2"
+  }
+}
